@@ -1,0 +1,25 @@
+{
+  "saldo": 118727103,
+  "transaksi": [
+    {
+      "tipe": "Pemasukan",
+      "jumlah": 123456789,
+      "waktu": "2026-02-02 03:14"
+    },
+    {
+      "tipe": "Pengeluaran",
+      "jumlah": 12356,
+      "waktu": "2026-02-02 03:14"
+    },
+    {
+      "tipe": "Pemasukan",
+      "jumlah": 233354,
+      "waktu": "2026-02-02 03:14"
+    },
+    {
+      "tipe": "Pengeluaran",
+      "jumlah": 4950684,
+      "waktu": "2026-02-02 03:14"
+    }
+  ]
+}
